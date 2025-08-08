@@ -1,0 +1,25 @@
+# Core AI/ML
+torch==2.1.0
+torchvision==0.16.0
+numpy==1.25.2
+scikit-learn==1.3.2
+sentence-transformers==2.2.2
+transformers==4.51.0
+tokenizers==0.19.1
+
+# FastAPI with full feature set
+fastapi[standard]==0.115.0
+uvicorn==0.27.1
+
+# Web tools
+requests==2.32.3
+
+# Optional: nếu cần inference LLM recommend (không bắt buộc)
+# vllm==0.8.3rc2.dev179
+
+# Optional: datasets if needed
+# datasets>=3.0.2
+
+# Optional: for image processing (nếu sản phẩm có hình ảnh, gallery)
+pillow==10.3.0
+

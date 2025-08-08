@@ -1,0 +1,64 @@
+2025-04-27 07:28:42 | 09c1866e-69cc-436c-8a66-4745dadb1eb8 | main | INFO | Accessed root endpoint
+2025-04-27 07:30:15 | search_logic | INFO | [Search] Incoming Query: 'leather bag' | top_k=5 | page=1 | page_size=5
+2025-04-27 07:30:15 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 25
+2025-04-27 07:30:15 | search_logic | DEBUG | [Rerank] Final reranked 25 items.
+2025-04-27 08:33:19 | search_logic | INFO | [Search] Incoming Query: 'morden laptop' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:33:19 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:33:19 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:33:19 | search_logic | INFO | [Search] Incoming Query: 'morden laptop' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:33:19 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:33:19 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:33:42 | search_logic | INFO | [Search] Incoming Query: 'denim jacket' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:33:42 | search_logic | INFO | [Search] Incoming Query: 'denim jacket' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:33:42 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:33:42 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:33:42 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:33:42 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:33:54 | search_logic | INFO | [Search] Incoming Query: 'vintage camera' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:33:54 | search_logic | INFO | [Search] Incoming Query: 'vintage camera' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:33:54 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:33:54 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:33:54 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:33:54 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:34:12 | search_logic | INFO | [Search] Incoming Query: 'vin' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:34:12 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:34:12 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:34:12 | search_logic | INFO | [Search] Incoming Query: 'vin' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:34:12 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:34:12 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:34:31 | search_logic | INFO | [Search] Incoming Query: 'jacket' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:34:31 | search_logic | INFO | [Search] Incoming Query: 'jacket' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:34:31 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:34:31 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:34:31 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:34:31 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:34:43 | search_logic | INFO | [Search] Incoming Query: 'jetback' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:34:43 | search_logic | INFO | [Search] Incoming Query: 'jetback' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:34:43 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:34:43 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:34:43 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:34:43 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:36:26 | search_logic | INFO | [Search] Incoming Query: 'a' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:36:26 | search_logic | INFO | [Search] Incoming Query: 'a' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:36:26 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:36:26 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:36:26 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:36:26 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:36:48 | search_logic | INFO | [Search] Incoming Query: 'classic film' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:36:48 | search_logic | INFO | [Search] Incoming Query: 'classic film' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:36:48 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:36:48 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:36:48 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:36:48 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:36:59 | search_logic | INFO | [Search] Incoming Query: 'film' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:36:59 | search_logic | INFO | [Search] Incoming Query: 'film' | top_k=50 | page=1 | page_size=5
+2025-04-27 08:36:59 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:36:59 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 08:36:59 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 08:36:59 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 09:25:37 | search_logic | INFO | [Search] Incoming Query: 'jacket' | top_k=50 | page=1 | page_size=5
+2025-04-27 09:25:37 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 09:25:37 | search_logic | DEBUG | [Rerank] Final reranked 43 items.
+2025-04-27 09:25:37 | search_logic | INFO | [Search] Incoming Query: 'jacket' | top_k=50 | page=1 | page_size=5
+2025-04-27 09:25:37 | search_logic | DEBUG | [Retrieve] Total Products: 43, Retrieval K: 43
+2025-04-27 09:25:37 | search_logic | DEBUG | [Rerank] Final reranked 43 items.

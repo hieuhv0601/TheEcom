@@ -1,0 +1,12 @@
+# app/config.yaml
+
+search:
+  candidate_k_ratio: 0.1 # Lấy 10% tổng số sản phẩm làm candidate
+  min_multiplier_topk: 5 # Nếu ít quá thì lấy ít nhất 5 lần top_k
+  boost_title_match: 0.2 # Boost nếu match title
+  boost_desc_match: 0.05 # Boost nếu match description
+  boost_category_match: 0.1 # Boost nếu match category
+  dynamic_retrieve: true # Cho phép dynamic retrieval (True/False)
+
+debug:
+  enable_debug_log: true # Bật log debug chi tiết khi search
